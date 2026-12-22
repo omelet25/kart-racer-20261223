@@ -1,0 +1,47 @@
+/* Verdant Glasshouse Karting page shell: one centred canvas, no external assets. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #17351f;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 50% -10%, #2e5d3a 0%, #17351f 62%);
+}
+
+#stage {
+  width: min(100vw, calc(100vh * 16 / 9));
+  padding: 0;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #bfe3c8;
+  border-radius: 10px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#fallback {
+  display: none;
+  color: #eaf5e4;
+  text-align: center;
+  padding: 16px;
+}
+
+noscript + #fallback { display: block; }
